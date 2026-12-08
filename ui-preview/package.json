@@ -1,0 +1,20 @@
+{
+  "name": "starocean-ui-preview",
+  "private": true,
+  "version": "0.1.0",
+  "description": "星海 ERP 纯前端界面预览。不接后端，不含业务规则。",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "vue": "3.5.47",
+    "vue-router": "4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "5.2.4",
+    "vite": "6.4.6"
+  }
+}

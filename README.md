@@ -146,6 +146,10 @@ make hooks     # 安装 Git hooks (lefthook)：提交前 gofmt/vet/生成物一�
 - 发现安全漏洞？**不要开公开 Issue**，见 [`SECURITY.md`](SECURITY.md)。
 - 生产 seed 请设置 `ADMIN_PASSWORD`，演示密码仅供本地评估。
 
+## UI 预览
+
+[`ui-preview/`](ui-preview/README.md) 是一份独立的 Vue 静态页面，用来看凭证、单据和五档权限的界面。它不参与 `starocean serve`，也不调用接口。
+
 ## 许可
 
 MIT — 详见 [LICENSE](LICENSE)
